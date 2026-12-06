@@ -36,7 +36,7 @@ function vLogin(msg) {
   app.innerHTML = `<section class="hero"><div>
   <h2>از پلهٔ اول تا معادله، با سرعت خودت</h2>
   <p class="mut">هر مرحله با یک درس کوتاه شروع می‌شود، بعد ۱۰ سؤال از بانک صدسؤالی همان مرحله می‌آید. فقط با ۱۰ پاسخ درست از ۱۰ به پلهٔ بعد می‌روی؛ اگر نشد، ۱۰ سؤال تازه می‌گیری.</p>
-  <form class="form" id="f"><label for="nm">نام و نام خانوادگی</label><input id="nm" required autocomplete="name" placeholder="مثلاً سارا احمدی">
+  <form class="form" id="f"><label for="nm">نام و نام خانوادگی</label><input id="nm" required autocomplete="name" placeholder="مثلاً کارن احمدی">
   <label for="cl">کلاس</label><input id="cl" required placeholder="مثلاً هفتم ۱">
   <label for="pn">رمز (۴ رقم؛ بار اول هر رمزی بنویسی همان رمز تو می‌شود)</label><input id="pn" required inputmode="numeric" autocomplete="off" maxlength="8" placeholder="مثلاً ۱۳۹۲" type="password">
   <button class="pri" type="submit" id="go">ورود و شروع</button><span class="msg" id="lm">${msg ? esc(msg) : ''}</span></form>
